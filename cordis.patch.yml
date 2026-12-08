@@ -1,0 +1,4 @@
+- insert:
+    - id: dataworks
+      name: dsh-plugin-dataworks
+      config: {}
