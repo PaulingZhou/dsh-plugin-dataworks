@@ -1,3 +1,5 @@
+[简体中文](README.md) | [English](README.en.md)
+
 # `dsh-plugin-dataworks`
 
 面向 **DeepSeek Harness (`@deepseek-ai/dsh`)** 的阿里云**私有云 / 专有云（Apsara Stack）DataWorks (`2020-05-18`) 与独立实时计算 Flink（Ververica VVP / FOAS）** 原生 Cordis 插件。
@@ -61,7 +63,7 @@ npm test
 
 方式一：通过 `dsh` CLI 直接添加本地插件包：
 ```bash
-npx @deepseek-ai/dsh plugin --profile web add /Users/zhousihang/project/dsh_plugin_dataworks
+npx @deepseek-ai/dsh plugin --profile web add /path/to/dsh-plugin-dataworks
 ```
 
 方式二：在 `~/.dsh/profiles/web/cordis.patch.yml` 中手动插入并配置私有云参数：
@@ -69,7 +71,7 @@ npx @deepseek-ai/dsh plugin --profile web add /Users/zhousihang/project/dsh_plug
 ```yaml
 - insert:
     - id: dataworks
-      name: /Users/zhousihang/project/dsh_plugin_dataworks
+      name: /path/to/dsh-plugin-dataworks
       config:
         # 密钥建议通过环境变量注入，也可在此直接填写
         accessKeyId: !!js process.env.DATAWORKS_ACCESS_KEY_ID
@@ -129,3 +131,9 @@ npx @deepseek-ai/dsh web
 | `FLINK_WORKSPACE` | Ververica 默认 Workspace ID |
 | `FLINK_NAMESPACE` | Ververica 默认 Namespace 或 FOAS 默认 ProjectName |
 | `FLINK_FOAS_STYLE` | FOAS 协议风格：`ROA`（默认）或 `RPC` |
+
+---
+
+## 许可证
+
+本项目基于 [MIT License](LICENSE) 开源。
